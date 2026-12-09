@@ -1,0 +1,29 @@
+name: Research heartbeat
+on:
+  schedule:
+    - cron: '23 */6 * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/research.yml'
+      - 'scripts/collect.py'
+permissions:
+  contents: write
+concurrency:
+  group: research-heartbeat
+  cancel-in-progress: false
+jobs:
+  collect:
+    if: github.event.repository.private == false
+    runs-on: ubuntu-latest
+    timeout-minutes: 3
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - run: python3 scripts/collect.py
+      - name: Save heartbeat
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add data/research.json
+          git diff --cached --quiet || git commit -m 'Update research heartbeat'
+          git push
