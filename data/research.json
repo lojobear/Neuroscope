@@ -1,8 +1,122 @@
 {
-  "last_attempt": "2026-12-09T21:40:18.784123+00:00",
+  "last_attempt": "2026-12-10T09:29:56.534712+00:00",
   "status": "ok",
-  "last_success": "2026-12-09T21:40:18.784123+00:00",
+  "last_success": "2026-12-10T09:29:56.534712+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.15396v1",
+      "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
+      "published": "2026-12-09T18:06:55Z",
+      "updated": "2026-12-09T18:06:55Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.15369v1",
+      "title": "Learning to Share, Not to Reason: What Recursive Collective Intelligence Teaches LLM Agent Groups",
+      "published": "2026-12-09T17:46:54Z",
+      "updated": "2026-12-09T17:46:54Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.15352v1",
+      "title": "Robot Daily Exam: Benchmarking Self-Improving Robot-Use Agents in Daily Work",
+      "published": "2026-12-09T17:36:59Z",
+      "updated": "2026-12-09T17:36:59Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.15254v1",
+      "title": "A Benchmark for Zero-Shot Temporal Action Detection with Multimodal Large Language Models",
+      "published": "2026-12-09T16:31:07Z",
+      "updated": "2026-12-09T16:31:07Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.15167v1",
+      "title": "Static Benchmarks Are Not Enough: The Need for Dynamic, Adversarial Evaluation of PHI-Handling Medical Agents",
+      "published": "2026-12-09T15:35:58Z",
+      "updated": "2026-12-09T15:35:58Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.15131v1",
+      "title": "MIRA: Multimodal Interleaved Reasoning with Adaptive Visual Tokens",
+      "published": "2026-12-09T15:16:40Z",
+      "updated": "2026-12-09T15:16:40Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14961v1",
+      "title": "AnomCraft: A Data Pipeline and Benchmark for Mask-Free Reference-Guided Anomaly Generation",
+      "published": "2026-12-09T13:24:33Z",
+      "updated": "2026-12-09T13:24:33Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14917v1",
+      "title": "UNTRACE: Visual Analytics of Uncertainty Dynamics in LLM Reasoning Traces",
+      "published": "2026-12-09T12:53:55Z",
+      "updated": "2026-12-09T12:53:55Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14905v1",
+      "title": "Target-Conditioned Spatial Audio Reasoning in Multi-Event Scenes",
+      "published": "2026-12-09T12:45:01Z",
+      "updated": "2026-12-09T12:45:01Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14725v1",
+      "title": "See Together, Understand Better, Drive Smarter: A Vision-Language Reasoning and Planning Benchmark for Cooperative Autonomous Driving",
+      "published": "2026-12-09T10:19:49Z",
+      "updated": "2026-12-09T10:19:49Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14646v1",
+      "title": "RoboEscape: A Physical Escape-Room Benchmark for Diagnosing Dual-System VLAs",
+      "published": "2026-12-09T09:34:18Z",
+      "updated": "2026-12-09T09:34:18Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14564v1",
+      "title": "Residual Thinking Injection: Rethinking Soft Token Signals for LLM Reasoning Enhancement",
+      "published": "2026-12-09T08:34:50Z",
+      "updated": "2026-12-09T08:34:50Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14471v1",
+      "title": "Find the Structure, Solve the PDE: Autonomous Reasoning in High Dimensions",
+      "published": "2026-12-09T07:12:43Z",
+      "updated": "2026-12-09T07:12:43Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14457v1",
+      "title": "Beyond Closed Vocabularies:A Benchmark for Continual Knowledge Tracing",
+      "published": "2026-12-09T06:59:21Z",
+      "updated": "2026-12-09T06:59:21Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14354v1",
+      "title": "DuplexWorld-Omni: Live benchmarking of full-duplex audio-visual agents on everyday tasks",
+      "published": "2026-12-09T05:12:57Z",
+      "updated": "2026-12-09T05:12:57Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14282v1",
+      "title": "Anymotion: A Dataset, Benchmark, and Baseline for Controllable Human Motion Editing",
+      "published": "2026-12-09T04:08:33Z",
+      "updated": "2026-12-09T04:08:33Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.14150v1",
+      "title": "RadXAI: Evidence-Grounded and Verifiable Reasoning for Medical VLMs Using Radiology Data",
+      "published": "2026-12-09T01:22:26Z",
+      "updated": "2026-12-09T01:22:26Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.13913v1",
+      "title": "High-Fertility Languages Reason in Compressed, Load-Bearing Chains",
+      "published": "2026-12-08T19:41:18Z",
+      "updated": "2026-12-08T19:41:18Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.13899v1",
+      "title": "CaP-Safe: Benchmarking Adversarial Robustness of Agent-Generated Robot Programs",
+      "published": "2026-12-08T19:25:34Z",
+      "updated": "2026-12-08T19:25:34Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.13637v1",
       "title": "FORGE-Bench: Factory-Oriented Reasoning and Generation Evaluation for Industrial Video Generation",
@@ -140,6 +254,10 @@
     },
     {
       "at": "2026-12-09T21:40:18.784123+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-10T09:29:56.534712+00:00",
       "status": "ok"
     }
   ],
