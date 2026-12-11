@@ -1,8 +1,74 @@
 {
-  "last_attempt": "2026-12-11T03:49:43.554578+00:00",
+  "last_attempt": "2026-12-11T20:45:50.381981+00:00",
   "status": "ok",
-  "last_success": "2026-12-11T03:49:43.554578+00:00",
+  "last_success": "2026-12-11T20:45:50.381981+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.17347v1",
+      "title": "MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search",
+      "published": "2026-12-10T18:59:59Z",
+      "updated": "2026-12-10T18:59:59Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.17319v1",
+      "title": "On-Policy Self Distillation As Automatisation: When and Why Thinking Collapses in Reasoning Models",
+      "published": "2026-12-10T18:57:36Z",
+      "updated": "2026-12-10T18:57:36Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.17285v1",
+      "title": "Do Generators Think in Pixels? Locating Reasoning in Image and Video Generators",
+      "published": "2026-12-10T18:46:30Z",
+      "updated": "2026-12-10T18:46:30Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.17241v1",
+      "title": "FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning",
+      "published": "2026-12-10T18:21:41Z",
+      "updated": "2026-12-10T18:21:41Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.17197v1",
+      "title": "Membrane Intelligence | Heart QC and DIWER: Architecture Level Hallucination Control Through Deterministic Governance, Evidence Reasoning, and Auditable Large Language Models",
+      "published": "2026-12-10T17:52:21Z",
+      "updated": "2026-12-10T17:52:21Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16976v1",
+      "title": "OmniPathBench: A Comprehensive Benchmark for Pathology MLLMs Across Visual Modalities and Clinical Tasks",
+      "published": "2026-12-10T15:53:53Z",
+      "updated": "2026-12-10T15:53:53Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16947v1",
+      "title": "CMed-Eval: A Systematic Chinese Medical Benchmark for Evaluating Large Language Models",
+      "published": "2026-12-10T15:38:44Z",
+      "updated": "2026-12-10T15:38:44Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16865v1",
+      "title": "From Solving Data Tasks to Learning a Data Space: Benchmarking Learning Capabilities of Data Agents",
+      "published": "2026-12-10T14:50:23Z",
+      "updated": "2026-12-10T14:50:23Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16826v1",
+      "title": "EvidenceQuest: A Woven, Deterministically Graded Benchmark for Reproducible Evaluations of Web Agents",
+      "published": "2026-12-10T14:25:45Z",
+      "updated": "2026-12-10T14:25:45Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16815v1",
+      "title": "Beating Exhaustive Search for Degree-Bounded Abductive Reasoning",
+      "published": "2026-12-10T14:14:44Z",
+      "updated": "2026-12-10T14:14:44Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16726v1",
+      "title": "When Reasoning Overrides Seeing: Diagnosing Conflicts Between Visual Evidence and Reasoning Chains in Multimodal Judges",
+      "published": "2026-12-10T13:11:43Z",
+      "updated": "2026-12-10T13:11:43Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.16633v1",
       "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
@@ -330,6 +396,10 @@
     },
     {
       "at": "2026-12-11T03:49:43.554578+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-11T20:45:50.381981+00:00",
       "status": "ok"
     }
   ],
