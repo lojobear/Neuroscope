@@ -1,8 +1,68 @@
 {
-  "last_attempt": "2026-12-10T09:58:37.055097+00:00",
+  "last_attempt": "2026-12-11T03:21:53.603433+00:00",
   "status": "ok",
-  "last_success": "2026-12-10T09:58:37.055097+00:00",
+  "last_success": "2026-12-11T03:21:53.603433+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.16633v1",
+      "title": "PhAIL: Real-Robot Policy Benchmarking from First Principles",
+      "published": "2026-12-10T12:16:22Z",
+      "updated": "2026-12-10T12:16:22Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16572v1",
+      "title": "Robust 3D Spatial Reasoning under Point-Cloud Degradation: From Diagnosis to Geometry-Anchored Visual Token Restoration",
+      "published": "2026-12-10T11:33:06Z",
+      "updated": "2026-12-10T11:33:06Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16436v1",
+      "title": "ReasonGrasp: Grounded Vision-Language Reasoning for Constraint-Aware and Multi-Stage Task-Oriented Grasping",
+      "published": "2026-12-10T09:39:17Z",
+      "updated": "2026-12-10T09:39:17Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16433v1",
+      "title": "Screenshot or Text Memory for GUI Agents? Public Benchmarks Almost Never Test When Pixels Matter",
+      "published": "2026-12-10T09:37:13Z",
+      "updated": "2026-12-10T09:37:13Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16386v1",
+      "title": "Beyond Reconstruction: A Multi-Level Benchmark with SVG-Specific Quality Metrics for Image-to-SVG Generation",
+      "published": "2026-12-10T09:08:58Z",
+      "updated": "2026-12-10T09:08:58Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16144v1",
+      "title": "Film2World: Reconstructing Worlds from Edited Films through Semantic and Geometric Reasoning",
+      "published": "2026-12-10T05:21:30Z",
+      "updated": "2026-12-10T05:21:30Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.16110v1",
+      "title": "Unknown Sources, Known Ancestors: Benchmarking Hierarchical Open-Set Synthetic Image Source Attribution",
+      "published": "2026-12-10T04:44:30Z",
+      "updated": "2026-12-10T04:44:30Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.15968v1",
+      "title": "MEMO: Memory-Guided Error Momentum for Prompt Optimization in Long-Context Reasoning",
+      "published": "2026-12-10T01:27:14Z",
+      "updated": "2026-12-10T01:27:14Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.15966v1",
+      "title": "Surrogate Choice Shapes Black-Box Optimization Benchmarking Conclusions: An Industrial Case Study",
+      "published": "2026-12-10T01:23:57Z",
+      "updated": "2026-12-10T01:23:57Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.15711v1",
+      "title": "ARAL RGB+D: A Multi-View Surveillance Benchmark for Generalizable Action Recognition",
+      "published": "2026-12-09T19:23:07Z",
+      "updated": "2026-12-09T19:23:07Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.15396v1",
       "title": "SwitchXL-Think - Pick Any Language of Thought: A Cold-Start Recipe for Switchable Reasoning Languages in LLMs",
@@ -262,6 +322,10 @@
     },
     {
       "at": "2026-12-10T09:58:37.055097+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-11T03:21:53.603433+00:00",
       "status": "ok"
     }
   ],
