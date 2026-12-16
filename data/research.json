@@ -1,8 +1,128 @@
 {
-  "last_attempt": "2026-12-15T05:38:18.122694+00:00",
+  "last_attempt": "2026-12-16T01:04:49.797325+00:00",
   "status": "ok",
-  "last_success": "2026-12-15T05:38:18.122694+00:00",
+  "last_success": "2026-12-16T01:04:49.797325+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.22815v1",
+      "title": "An Interactive Simulation Benchmark for Sequential Diagnosis of Engineered Systems",
+      "published": "2026-12-14T18:01:33Z",
+      "updated": "2026-12-14T18:01:33Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.22794v1",
+      "title": "PreferTripPlan: Benchmarking Preference-Aware Planning with LLMs",
+      "published": "2026-12-14T17:51:40Z",
+      "updated": "2026-12-14T17:51:40Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.22655v1",
+      "title": "FRAME: Fact-Grounded Reasoning and Arbitration for Multiple Embodied Agents on Edge Devices",
+      "published": "2026-12-14T16:42:13Z",
+      "updated": "2026-12-14T16:42:13Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.22646v1",
+      "title": "Benchmarking hosted and local System One models on regulated and sensitive text",
+      "published": "2026-12-14T16:38:14Z",
+      "updated": "2026-12-14T16:38:14Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.22627v1",
+      "title": "GLOBALVQA: Benchmarking Global Visual and Textual Perception in Vision-Language Models",
+      "published": "2026-12-14T16:28:31Z",
+      "updated": "2026-12-14T16:28:31Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.22586v1",
+      "title": "RuleReveal: Deployment-Aware Diagnostic Benchmarks for Decision Agents",
+      "published": "2026-12-14T16:10:07Z",
+      "updated": "2026-12-14T16:10:07Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.22551v1",
+      "title": "Testing Context Compression for Long AI Agent Runs: An Evidence-Retention Benchmark",
+      "published": "2026-12-14T15:51:59Z",
+      "updated": "2026-12-14T15:51:59Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.22462v1",
+      "title": "EarthArena: Benchmarking Agents on Real-world, Long-Horizon Scientific Tasks in Earth Observation",
+      "published": "2026-12-14T15:18:31Z",
+      "updated": "2026-12-14T15:18:31Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.22311v1",
+      "title": "Zero-Shot Logical Reasoning for Arbitrarily Structured Queries on Knowledge Graphs",
+      "published": "2026-12-14T14:09:15Z",
+      "updated": "2026-12-14T14:09:15Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.22279v1",
+      "title": "Bridging the Reachability-Completion Gap in Active UAV Vision-Language Navigation: A Benchmark and Framework",
+      "published": "2026-12-14T13:51:30Z",
+      "updated": "2026-12-14T13:51:30Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.22238v1",
+      "title": "Sumeru-4B: Pushing the Frontier of Scientific Reasoning at 4B Scale",
+      "published": "2026-12-14T13:26:46Z",
+      "updated": "2026-12-14T13:26:46Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.22133v1",
+      "title": "FakeFlickr: A Paired Benchmark for AI-Generated Image Detection with Recursive Generative Inpainting",
+      "published": "2026-12-14T12:35:23Z",
+      "updated": "2026-12-14T12:35:23Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.21946v1",
+      "title": "SWE-Quant: Benchmarking Coding Agents on Real-World Quantitative Finance Tasks",
+      "published": "2026-12-14T10:40:25Z",
+      "updated": "2026-12-14T10:40:25Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.21852v1",
+      "title": "Retrieve, Read, or Reason? Dynamic Action Trajectory Optimization for Multimodal Document Understanding",
+      "published": "2026-12-14T09:46:54Z",
+      "updated": "2026-12-14T09:46:54Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.21630v1",
+      "title": "SWE-KERNEL-BENCH: A Live Benchmark for GPU Kernel Generation",
+      "published": "2026-12-14T07:06:54Z",
+      "updated": "2026-12-14T07:06:54Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.21572v1",
+      "title": "From Non-Reasoning to Reasoning: Task-Aware Self-Replay for Continual Learning of LLMs",
+      "published": "2026-12-14T06:27:50Z",
+      "updated": "2026-12-14T06:27:50Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.21565v1",
+      "title": "Buffer of Program: Reusing Executable Examples for LLM Reasoning",
+      "published": "2026-12-14T06:21:29Z",
+      "updated": "2026-12-14T06:21:29Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.21529v1",
+      "title": "SteerNavy: A Small Navigator That Learns When to Accept and How to Repair LLM Reasoning",
+      "published": "2026-12-14T05:44:56Z",
+      "updated": "2026-12-14T05:44:56Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.21481v1",
+      "title": "RiverBio: Benchmark for Biodiversity Understanding and Ecological Reasoning",
+      "published": "2026-12-14T04:43:24Z",
+      "updated": "2026-12-14T04:43:24Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.21468v1",
+      "title": "Do Reasoning Models Learn When to Revise, or Only How Often?",
+      "published": "2026-12-14T04:31:07Z",
+      "updated": "2026-12-14T04:31:07Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.20965v1",
       "title": "Curriculum-Aligned Formal Program Specification Using a Locally Fine-Tuned Small Language Model: Benchmark Evaluation and Student Perceptions",
@@ -654,6 +774,10 @@
     },
     {
       "at": "2026-12-15T05:38:18.122694+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-16T01:04:49.797325+00:00",
       "status": "ok"
     }
   ],
