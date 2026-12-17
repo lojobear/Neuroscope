@@ -1,8 +1,20 @@
 {
-  "last_attempt": "2026-12-16T21:55:14.616138+00:00",
+  "last_attempt": "2026-12-17T02:19:01.378172+00:00",
   "status": "ok",
-  "last_success": "2026-12-16T21:55:14.616138+00:00",
+  "last_success": "2026-12-17T02:19:01.378172+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.25601v1",
+      "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
+      "published": "2026-12-15T23:10:28Z",
+      "updated": "2026-12-15T23:10:28Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.25599v1",
+      "title": "Do Loops Count as Reasoning Steps? On the Nature of Recurrence in Pretrained Looped Language Models",
+      "published": "2026-12-15T23:06:26Z",
+      "updated": "2026-12-15T23:06:26Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.25122v1",
       "title": "RoboRSIBench: Benchmarking Recursive Self-Improvement in Embodied Agents",
@@ -918,6 +930,10 @@
     },
     {
       "at": "2026-12-16T21:55:14.616138+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-17T02:19:01.378172+00:00",
       "status": "ok"
     }
   ],
