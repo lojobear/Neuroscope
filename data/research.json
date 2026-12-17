@@ -1,8 +1,116 @@
 {
-  "last_attempt": "2026-12-17T02:45:56.742020+00:00",
+  "last_attempt": "2026-12-17T09:40:07.470334+00:00",
   "status": "ok",
-  "last_success": "2026-12-17T02:45:56.742020+00:00",
+  "last_success": "2026-12-17T09:40:07.470334+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.27226v1",
+      "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
+      "published": "2026-12-16T18:59:31Z",
+      "updated": "2026-12-16T18:59:31Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.27115v1",
+      "title": "Mind and Hand: Unifying Visual Imagination and Tool Use for Visual Reasoning",
+      "published": "2026-12-16T18:20:35Z",
+      "updated": "2026-12-16T18:20:35Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.27114v1",
+      "title": "CARI: Chain-Aware Recursive Induction Towards Coherent Multi-Step Visual Reasoning",
+      "published": "2026-12-16T18:20:30Z",
+      "updated": "2026-12-16T18:20:30Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.27086v1",
+      "title": "BrainTRACE v2: Benchmarking Vision-Language Models and Tool-Using Agents on Multi-Disease, Longitudinal Brain MRI",
+      "published": "2026-12-16T18:05:17Z",
+      "updated": "2026-12-16T18:05:17Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.27085v1",
+      "title": "Do Language Models Cite What They Say? Evidence from ViOMuRe, a Vietnamese Benchmark for Citation-Grounded Question Answering",
+      "published": "2026-12-16T18:04:13Z",
+      "updated": "2026-12-16T18:04:13Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26972v1",
+      "title": "StatValidBench: Benchmarking Statistical Conclusion Support in Data Analysis Agents",
+      "published": "2026-12-16T17:08:50Z",
+      "updated": "2026-12-16T17:08:50Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26870v1",
+      "title": "ReValue: Betting Against the Majority in Prediction Markets Reduces Conformity and Improves Multi-Agent Reasoning",
+      "published": "2026-12-16T16:12:01Z",
+      "updated": "2026-12-16T16:12:01Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26859v1",
+      "title": "Studying Mathematical Reasoning through the Gadget Game",
+      "published": "2026-12-16T16:01:26Z",
+      "updated": "2026-12-16T16:01:26Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26760v1",
+      "title": "DuplexGUI: Benchmarking Full-Duplex Interaction for GUI Agents",
+      "published": "2026-12-16T15:16:06Z",
+      "updated": "2026-12-16T15:16:06Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26638v1",
+      "title": "Beyond Meter: Benchmarking Formal Compliance, Lexical Diversity, and Aesthetic Quality in Persian Poetry Generation",
+      "published": "2026-12-16T14:22:53Z",
+      "updated": "2026-12-16T14:22:53Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26529v1",
+      "title": "Long-Horizon Security, Short-Horizon Benchmarks: A Critical Review of AI Agent Guardrail Evaluation",
+      "published": "2026-12-16T13:06:34Z",
+      "updated": "2026-12-16T13:06:34Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26400v1",
+      "title": "Benchmarking the Energy of Successful AI Goals on the NVIDIA GB10: Readings, Trust and a Public Leaderboard",
+      "published": "2026-12-16T11:34:19Z",
+      "updated": "2026-12-16T11:34:19Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26367v1",
+      "title": "Can LLM Agents Design Real Machines? A Reference-Free Benchmark for Mechanical Assemblies",
+      "published": "2026-12-16T11:06:54Z",
+      "updated": "2026-12-16T11:06:54Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26220v1",
+      "title": "Rethinking Latent Reasoning Methods: Latent Reasoning LLMs Have Not Taken Advantage of Token Continuity",
+      "published": "2026-12-16T09:35:37Z",
+      "updated": "2026-12-16T09:35:37Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26098v1",
+      "title": "When a Wrong Draft Lingers: Markov-Consistent Policy Optimization for Math Reasoning",
+      "published": "2026-12-16T07:58:37Z",
+      "updated": "2026-12-16T07:58:37Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26038v1",
+      "title": "EviForensics: Do Forensic Reasoners Check the Image? Evidence-Grounded Detection, Localization, and Explanation",
+      "published": "2026-12-16T07:21:15Z",
+      "updated": "2026-12-16T07:21:15Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.26010v1",
+      "title": "LifeArcBench: Benchmarking Personal Agents on Long-Horizon Everyday Life Delegation",
+      "published": "2026-12-16T06:54:46Z",
+      "updated": "2026-12-16T06:54:46Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.25837v1",
+      "title": "Benchmarking and Advancing Physical Reasoning in Large Language Models Through Agents",
+      "published": "2026-12-16T03:46:35Z",
+      "updated": "2026-12-16T03:46:35Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.25601v1",
       "title": "AgentOrdeal: A Reproducible Benchmark for Security Evaluation of Autonomous AI Agents",
@@ -938,6 +1046,10 @@
     },
     {
       "at": "2026-12-17T02:45:56.742020+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-17T09:40:07.470334+00:00",
       "status": "ok"
     }
   ],
