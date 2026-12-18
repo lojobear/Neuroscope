@@ -1,8 +1,128 @@
 {
-  "last_attempt": "2026-12-18T00:58:35.089419+00:00",
+  "last_attempt": "2026-12-18T06:30:04.823474+00:00",
   "status": "ok",
-  "last_success": "2026-12-18T00:58:35.089419+00:00",
+  "last_success": "2026-12-18T06:30:04.823474+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.29424v1",
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "published": "2026-12-17T18:58:00Z",
+      "updated": "2026-12-17T18:58:00Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.29403v1",
+      "title": "Curse of Corpus: Do Models Reason Beyond Counting and Composition?",
+      "published": "2026-12-17T18:53:52Z",
+      "updated": "2026-12-17T18:53:52Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.29393v1",
+      "title": "Benchmarking Embodied Fluid Intelligence",
+      "published": "2026-12-17T18:51:00Z",
+      "updated": "2026-12-17T18:51:00Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.29218v1",
+      "title": "MisLocus: A single-cell imaging benchmark for protein mislocalization",
+      "published": "2026-12-17T17:33:38Z",
+      "updated": "2026-12-17T17:33:38Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.29210v1",
+      "title": "TriLoupe: A Self-Evolving Multimodal Reasoning Agent for Hierarchical Taxonomic Identification and Discovery",
+      "published": "2026-12-17T17:28:45Z",
+      "updated": "2026-12-17T17:28:45Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.29063v1",
+      "title": "CryptoBench-SC: A Benchmark for Verifiable Evaluation of Agents in Symmetric Cryptanalysis",
+      "published": "2026-12-17T16:22:08Z",
+      "updated": "2026-12-17T16:22:08Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28948v1",
+      "title": "Omni-PsyBench: Benchmarking Counseling Competence of Text and Speech Language Models over Multi-Session Counseling",
+      "published": "2026-12-17T15:38:24Z",
+      "updated": "2026-12-17T15:38:24Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28817v1",
+      "title": "ARC-AGI-3D: Benchmarking Task Execution from Abstract Goals in Simulated 3D Environments",
+      "published": "2026-12-17T14:40:56Z",
+      "updated": "2026-12-17T14:40:56Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28768v1",
+      "title": "Pine Voice 1.0: Real-Time Reasoning for Complex Tasks",
+      "published": "2026-12-17T14:21:00Z",
+      "updated": "2026-12-17T14:21:00Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28726v1",
+      "title": "RAC-Nav: Benchmarking and Improving Social Robot Navigation in Dynamic Human Environments",
+      "published": "2026-12-17T14:05:36Z",
+      "updated": "2026-12-17T14:05:36Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28703v1",
+      "title": "LexBench-Web-Fetch: A Live-Web Content Acquisition Benchmark for Agent-Oriented Browsers and Web Tools",
+      "published": "2026-12-17T13:52:23Z",
+      "updated": "2026-12-17T13:52:23Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28533v1",
+      "title": "A Benchmarking and Evaluation Framework for Measuring the Performance of Large Language Models in Open-Ended Medical Question Answering",
+      "published": "2026-12-17T12:25:51Z",
+      "updated": "2026-12-17T12:25:51Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28517v1",
+      "title": "From Local Edits to Repository Closure: A Benchmark and Evolved Skills for LaTeX Authoring Agents",
+      "published": "2026-12-17T12:16:22Z",
+      "updated": "2026-12-17T12:16:22Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28470v1",
+      "title": "PACE-Bench: Evaluating Large Language Models on Exercise Science Reasoning and Safe Clinical Exercise Prescription",
+      "published": "2026-12-17T12:02:51Z",
+      "updated": "2026-12-17T12:02:51Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28357v1",
+      "title": "COBIR: Adaptive Intervention-Mode Routing for Cost-Efficient Reasoning",
+      "published": "2026-12-17T10:34:40Z",
+      "updated": "2026-12-17T10:34:40Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.28106v1",
+      "title": "DECIDE Benchmark: Decision Evaluation in Calls",
+      "published": "2026-12-17T07:40:36Z",
+      "updated": "2026-12-17T07:40:36Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.27975v1",
+      "title": "Forging Obstacles into Reasoning via Guided Exploration",
+      "published": "2026-12-17T05:54:39Z",
+      "updated": "2026-12-17T05:54:39Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.27911v1",
+      "title": "Intelligent but Unanchored: Rethinking Data and Benchmarks for AI-Driven Materials Discovery",
+      "published": "2026-12-17T05:01:29Z",
+      "updated": "2026-12-17T05:01:29Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.27806v1",
+      "title": "Loghub-3.0: A Large-Scale SWE-Aligned Observability Benchmark for Agentic Cloud Systems",
+      "published": "2026-12-17T03:07:24Z",
+      "updated": "2026-12-17T03:07:24Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.27710v1",
+      "title": "Do LLM Judges Agree With Experts? An LLM-as-a-Judge Audit of Medical AI Agent Benchmarks",
+      "published": "2026-12-17T01:06:13Z",
+      "updated": "2026-12-17T01:06:13Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.27226v1",
       "title": "MOSAIC: Benchmarking Late-Bound Robotic Manipulation",
@@ -1078,6 +1198,10 @@
     },
     {
       "at": "2026-12-18T00:58:35.089419+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-18T06:30:04.823474+00:00",
       "status": "ok"
     }
   ],
