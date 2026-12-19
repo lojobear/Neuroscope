@@ -1,7 +1,7 @@
 {
-  "last_attempt": "2026-12-19T02:01:50.924645+00:00",
-  "status": "error",
-  "last_success": "2026-12-18T23:03:12.813612+00:00",
+  "last_attempt": "2026-12-19T02:36:53.352867+00:00",
+  "status": "ok",
+  "last_success": "2026-12-19T02:36:53.352867+00:00",
   "papers": [
     {
       "id": "https://arxiv.org/abs/2612.29424v1",
@@ -1054,7 +1054,7 @@
       "updated": "2026-12-07T20:55:17Z"
     }
   ],
-  "error": "TimeoutError",
+  "error": null,
   "history": [
     {
       "at": "2026-12-09T05:50:40.975812+00:00",
@@ -1235,6 +1235,10 @@
     {
       "at": "2026-12-19T02:01:50.924645+00:00",
       "status": "error"
+    },
+    {
+      "at": "2026-12-19T02:36:53.352867+00:00",
+      "status": "ok"
     }
   ],
   "source": "arXiv metadata; not peer review or capability measurements"
