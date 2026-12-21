@@ -1,8 +1,74 @@
 {
-  "last_attempt": "2026-12-21T02:37:35.272897+00:00",
+  "last_attempt": "2026-12-21T07:15:31.907263+00:00",
   "status": "ok",
-  "last_success": "2026-12-21T02:37:35.272897+00:00",
+  "last_success": "2026-12-21T07:15:31.907263+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.31065v1",
+      "title": "Think Smarter, Focus Wisely: Adaptive Cognitive Allocation for LLM Reasoning",
+      "published": "2026-12-18T16:11:58Z",
+      "updated": "2026-12-18T16:11:58Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.31018v1",
+      "title": "Thinking Slow about Ethics: Theory of Mind and the Limits of Neural Moral Reasoning",
+      "published": "2026-12-18T15:52:48Z",
+      "updated": "2026-12-18T15:52:48Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.30897v1",
+      "title": "SonoArena: Formulating and Benchmarking Agentic Decision-Making in Ultrasound Examination",
+      "published": "2026-12-18T14:51:34Z",
+      "updated": "2026-12-18T14:51:34Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.30845v1",
+      "title": "The Cluster Count Conundrum: A Systematic Benchmark and Best Practices Guide for Determining the Number of Clusters",
+      "published": "2026-12-18T14:24:11Z",
+      "updated": "2026-12-18T14:24:11Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.30825v1",
+      "title": "AgenttackBench: Multi-Host Long-Horizon Penetration Benchmark",
+      "published": "2026-12-18T14:10:59Z",
+      "updated": "2026-12-18T14:10:59Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.30824v1",
+      "title": "Where to Recompute: Learning Recoverability for Compute-Efficient LLM Reasoning",
+      "published": "2026-12-18T14:10:07Z",
+      "updated": "2026-12-18T14:10:07Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.30753v1",
+      "title": "Benchmarking and Developing Optimized Agentic AI Workflows for Enterprise Customer Service in Dual-Control Environments",
+      "published": "2026-12-18T13:36:00Z",
+      "updated": "2026-12-18T13:36:00Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.30536v1",
+      "title": "Evaluating Cultural Knowledge and Reasoning in LLMs Through Persian Allusions",
+      "published": "2026-12-18T11:22:06Z",
+      "updated": "2026-12-18T11:22:06Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.30272v1",
+      "title": "A site-resolved representation for language-model reasoning on large crystals",
+      "published": "2026-12-18T08:11:23Z",
+      "updated": "2026-12-18T08:11:23Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.30271v1",
+      "title": "CHARM: Benchmarking Capability-to-Harm Generalization in Generalist Robot Policies",
+      "published": "2026-12-18T08:10:15Z",
+      "updated": "2026-12-18T08:10:15Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.30065v1",
+      "title": "Learn in Space: On-Policy Distillation via Spatial Divergence for Vision-Centric Reasoning",
+      "published": "2026-12-18T05:24:46Z",
+      "updated": "2026-12-18T05:24:46Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.30006v1",
       "title": "VideoTBA: Building Time Budget Awareness into Long-Video Reasoning Agents",
@@ -1354,6 +1420,10 @@
     },
     {
       "at": "2026-12-21T02:37:35.272897+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-21T07:15:31.907263+00:00",
       "status": "ok"
     }
   ],
