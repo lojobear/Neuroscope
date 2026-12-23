@@ -1,8 +1,128 @@
 {
-  "last_attempt": "2026-12-23T02:53:04.231616+00:00",
+  "last_attempt": "2026-12-23T09:51:21.059599+00:00",
   "status": "ok",
-  "last_success": "2026-12-23T02:53:04.231616+00:00",
+  "last_success": "2026-12-23T09:51:21.059599+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.37731v1",
+      "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
+      "published": "2026-12-22T18:56:53Z",
+      "updated": "2026-12-22T18:56:53Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.37610v1",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "published": "2026-12-22T18:05:51Z",
+      "updated": "2026-12-22T18:05:51Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.37273v1",
+      "title": "LatentTrack: Structured Latent Reasoning for Embodied Visual Tracking",
+      "published": "2026-12-22T15:19:16Z",
+      "updated": "2026-12-22T15:19:16Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.37187v1",
+      "title": "Physical intelligence through interaction and unified belief-grounded reasoning",
+      "published": "2026-12-22T14:38:53Z",
+      "updated": "2026-12-22T14:38:53Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.37097v1",
+      "title": "RayCode: Thinking with Rays for Zero-Shot Spatial Reasoning",
+      "published": "2026-12-22T13:58:37Z",
+      "updated": "2026-12-22T13:58:37Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.37049v1",
+      "title": "MobiCLI: Benchmarking CLI and Hybrid GUI-CLI Interaction for Mobile Agents",
+      "published": "2026-12-22T13:37:45Z",
+      "updated": "2026-12-22T13:37:45Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36864v1",
+      "title": "A Quantitative Strategic Logic for Reasoning about Bias in Probabilistic Multiagent Systems",
+      "published": "2026-12-22T11:51:07Z",
+      "updated": "2026-12-22T11:51:07Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36859v1",
+      "title": "Language Models Weigh Reasons: Mechanistic Evidence of Moral Competence",
+      "published": "2026-12-22T11:48:55Z",
+      "updated": "2026-12-22T11:48:55Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36803v1",
+      "title": "InsightLeak: Shared Reasoning Traces Reveal Private Tasks in Multi-Agent Federation",
+      "published": "2026-12-22T11:15:53Z",
+      "updated": "2026-12-22T11:15:53Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36769v1",
+      "title": "Do LLMs Fail for the Same Reason? Diagnosing Reasoning Weaknesses Through Physics",
+      "published": "2026-12-22T10:54:37Z",
+      "updated": "2026-12-22T10:54:37Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36721v1",
+      "title": "Removing Shortcuts Is Not Enough: Auditing Graph Reasoning",
+      "published": "2026-12-22T10:28:11Z",
+      "updated": "2026-12-22T10:28:11Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36580v1",
+      "title": "OmniZPD: Token Compression via Policy Optimization and Self-Distillation for Omni-Modal Reasoning",
+      "published": "2026-12-22T08:58:50Z",
+      "updated": "2026-12-22T08:58:50Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36543v1",
+      "title": "Overview of the FinReason Cup 2026 Task 1: Verifiable Financial Chain Reasoning",
+      "published": "2026-12-22T08:31:40Z",
+      "updated": "2026-12-22T08:31:40Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36541v1",
+      "title": "Ambiguity Is Not Difficulty: Benchmarking Ambiguous Natural-Language-to-LTL Translation",
+      "published": "2026-12-22T08:31:12Z",
+      "updated": "2026-12-22T08:31:12Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36461v1",
+      "title": "FlashRobo: Your VLM is a Robot Policy via Real-Time Reasoning",
+      "published": "2026-12-22T07:40:33Z",
+      "updated": "2026-12-22T07:40:33Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36344v1",
+      "title": "How Much of Agent-Benchmark Progress Is Certifiable?",
+      "published": "2026-12-22T06:03:14Z",
+      "updated": "2026-12-22T06:03:14Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36282v1",
+      "title": "OligoBench: Benchmarking Foundation Models for Biological Feature Discovery in Oligonucleotide Design",
+      "published": "2026-12-22T05:01:23Z",
+      "updated": "2026-12-22T05:01:23Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36184v1",
+      "title": "From Rules to Concepts and Back: Learning Relational Abstractions for Multi-Hop Reasoning",
+      "published": "2026-12-22T03:13:28Z",
+      "updated": "2026-12-22T03:13:28Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36183v1",
+      "title": "Minecraft-CoT: Rethinking Reasoning Supervision for Embodied Agents",
+      "published": "2026-12-22T03:12:42Z",
+      "updated": "2026-12-22T03:12:42Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.36165v1",
+      "title": "CFR-bench: A benchmark for evaluating large language models on complex code reasoning",
+      "published": "2026-12-22T02:56:56Z",
+      "updated": "2026-12-22T02:56:56Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.36105v1",
       "title": "Perturbed Visual Keys and Values as a Contrastive Reference for Multi-Image Reasoning",
@@ -1680,6 +1800,10 @@
     },
     {
       "at": "2026-12-23T02:53:04.231616+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-23T09:51:21.059599+00:00",
       "status": "ok"
     }
   ],
