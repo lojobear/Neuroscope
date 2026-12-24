@@ -1,8 +1,86 @@
 {
-  "last_attempt": "2026-12-24T02:30:51.408744+00:00",
-  "status": "error",
-  "last_success": "2026-12-23T23:29:04.971152+00:00",
+  "last_attempt": "2026-12-24T03:41:13.044476+00:00",
+  "status": "ok",
+  "last_success": "2026-12-24T03:41:13.044476+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.38824v1",
+      "title": "OpenProblemBench: Counterexample Benchmarking LLMs on Constructing Refutations for Frontier Mathematical Conjectures",
+      "published": "2026-12-23T10:55:52Z",
+      "updated": "2026-12-23T10:55:52Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.38683v1",
+      "title": "LatentRisk-JA: A Psychiatrist-Reviewed Japanese Benchmark for Evaluating LLM Response Safety under Culturally Latent Mental Health Risk",
+      "published": "2026-12-23T09:21:56Z",
+      "updated": "2026-12-23T09:21:56Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.38635v1",
+      "title": "Safety Is Discernment, Not Refusal: Teaching Large Reasoning Models to Judge Before They Act",
+      "published": "2026-12-23T09:05:15Z",
+      "updated": "2026-12-23T09:05:15Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.38239v1",
+      "title": "When Should LLM Reasoning Consult Another Model? Uncertainty-Guided Cross-Source Response Acquisition",
+      "published": "2026-12-23T03:22:45Z",
+      "updated": "2026-12-23T03:22:45Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.38231v1",
+      "title": "Darwin-27B: A Model with Domain-Specific Post-Training for Scientific Reasoning and Research Workflows",
+      "published": "2026-12-23T03:18:29Z",
+      "updated": "2026-12-23T03:18:29Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.38051v1",
+      "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+      "published": "2026-12-22T23:25:11Z",
+      "updated": "2026-12-22T23:25:11Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.38043v1",
+      "title": "Social Lens: Simulating and Benchmarking the Social Behavior of Language Models in Social Deduction Games",
+      "published": "2026-12-22T23:19:03Z",
+      "updated": "2026-12-22T23:19:03Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.38027v1",
+      "title": "RushHour: A Recovery Framework and Correctness Benchmark for LLM-Based Repair of HPC Workflows",
+      "published": "2026-12-22T22:59:46Z",
+      "updated": "2026-12-22T22:59:46Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.37917v1",
+      "title": "Can General-Purpose AI Assistants Plan an EV Road Trip? A mechanically scored benchmark of ChatGPT, Claude and Gemini against a charging-aware planner",
+      "published": "2026-12-22T20:56:08Z",
+      "updated": "2026-12-22T20:56:08Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.37911v1",
+      "title": "SHARP: Structured Hierarchical Agentic Reasoning for Corporate Bond Pricing",
+      "published": "2026-12-22T20:48:27Z",
+      "updated": "2026-12-22T20:48:27Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.37882v1",
+      "title": "From Olympiads to Word Problems: Exposing Reasoning Gaps in Large Language Models",
+      "published": "2026-12-22T20:21:26Z",
+      "updated": "2026-12-22T20:21:26Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.37863v1",
+      "title": "SIRA: Visibility-Coupled Memory for Grounded Reasoning in Long-Term Indoor Video",
+      "published": "2026-12-22T19:56:42Z",
+      "updated": "2026-12-22T19:56:42Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.37838v1",
+      "title": "Production Engineering Benchmark (PEB): Grading AI Agents on Live Production Systems",
+      "published": "2026-12-22T19:19:02Z",
+      "updated": "2026-12-22T19:19:02Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.37731v1",
       "title": "FARM: Cost-Effective Compiler Bug Detection via Agentic Reasoning and CPU Co-Allocation",
@@ -14,6 +92,12 @@
       "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
       "published": "2026-12-22T18:05:51Z",
       "updated": "2026-12-22T18:05:51Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.37610v2",
+      "title": "Speak, Plan, Switch: A Benchmark and Interactive Agent Harness for Acting on Evolving User Intent",
+      "published": "2026-12-22T18:05:51Z",
+      "updated": "2026-12-23T06:29:51Z"
     },
     {
       "id": "https://arxiv.org/abs/2612.37273v1",
@@ -1480,7 +1564,7 @@
       "updated": "2026-12-07T20:55:17Z"
     }
   ],
-  "error": "HTTPError",
+  "error": null,
   "history": [
     {
       "at": "2026-12-09T05:50:40.975812+00:00",
@@ -1829,6 +1913,10 @@
     {
       "at": "2026-12-24T02:30:51.408744+00:00",
       "status": "error"
+    },
+    {
+      "at": "2026-12-24T03:41:13.044476+00:00",
+      "status": "ok"
     }
   ],
   "source": "arXiv metadata; not peer review or capability measurements"
