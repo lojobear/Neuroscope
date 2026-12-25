@@ -1,8 +1,44 @@
 {
-  "last_attempt": "2026-12-25T03:21:40.902754+00:00",
+  "last_attempt": "2026-12-25T10:20:00.070828+00:00",
   "status": "ok",
-  "last_success": "2026-12-25T03:21:40.902754+00:00",
+  "last_success": "2026-12-25T10:20:00.070828+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.41432v1",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "published": "2026-12-24T18:56:31Z",
+      "updated": "2026-12-24T18:56:31Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.41423v1",
+      "title": "At the Edge of Medical Understanding: Benchmark for Prediction and Insight Generation on Anomalous Cases",
+      "published": "2026-12-24T18:54:27Z",
+      "updated": "2026-12-24T18:54:27Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.41301v1",
+      "title": "MurdokuBench: Interactive Multimodal Reasoning with Verifiable Solutions",
+      "published": "2026-12-24T17:33:01Z",
+      "updated": "2026-12-24T17:33:01Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.41209v1",
+      "title": "AWKN-Mark: A Stage-Level Benchmark for Whole-Body Humanoid Loco-Manipulation with Real-to-Sim Validation",
+      "published": "2026-12-24T16:24:52Z",
+      "updated": "2026-12-24T16:24:52Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40941v1",
+      "title": "CCV: Compositional Consensus Verification for Multimodal Geometry Reasoning",
+      "published": "2026-12-24T13:01:54Z",
+      "updated": "2026-12-24T13:01:54Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40836v1",
+      "title": "TailNLG: A Multilingual Benchmark Addressing Verbalization of Long-Tail Entities",
+      "published": "2026-12-24T11:46:06Z",
+      "updated": "2026-12-24T11:46:06Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.40697v1",
       "title": "DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation",
@@ -32,6 +68,30 @@
       "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
       "published": "2026-12-24T08:22:09Z",
       "updated": "2026-12-24T08:22:09Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40545v1",
+      "title": "The Xu-TGR Criteria for Artificial General Intelligence: From the Concept of Generality to a Minimal Benchmark Design for Quasi-AGI",
+      "published": "2026-12-24T08:04:49Z",
+      "updated": "2026-12-24T08:04:49Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40465v1",
+      "title": "Auth2State: Benchmarking Personalized Privacy in LLM Agent Memory",
+      "published": "2026-12-24T07:16:44Z",
+      "updated": "2026-12-24T07:16:44Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40380v1",
+      "title": "Do Embeddings Know the Physical States? A Benchmark for Representations of Environmental Ecosystems",
+      "published": "2026-12-24T05:56:24Z",
+      "updated": "2026-12-24T05:56:24Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40379v1",
+      "title": "Do What You Say: Towards Verifiable Reasoning for Scientific Editing",
+      "published": "2026-12-24T05:54:50Z",
+      "updated": "2026-12-24T05:54:50Z"
     },
     {
       "id": "https://arxiv.org/abs/2612.40264v1",
@@ -2098,6 +2158,10 @@
     },
     {
       "at": "2026-12-25T03:21:40.902754+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-25T10:20:00.070828+00:00",
       "status": "ok"
     }
   ],
