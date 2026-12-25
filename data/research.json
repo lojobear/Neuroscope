@@ -1,8 +1,74 @@
 {
-  "last_attempt": "2026-12-24T23:13:53.212955+00:00",
+  "last_attempt": "2026-12-25T03:02:02.932164+00:00",
   "status": "ok",
-  "last_success": "2026-12-24T23:13:53.212955+00:00",
+  "last_success": "2026-12-25T03:02:02.932164+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.40697v1",
+      "title": "DeRTL: Decoupling Design Reasoning from Implementation for Agentic RTL Generation",
+      "published": "2026-12-24T09:58:00Z",
+      "updated": "2026-12-24T09:58:00Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40659v1",
+      "title": "Experimental design and scoring shape model rankings across biological AI benchmarks",
+      "published": "2026-12-24T09:28:17Z",
+      "updated": "2026-12-24T09:28:17Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40646v1",
+      "title": "Text-to-SQL, Chain-of-Thought, graph-based reasoning, semantic parsing",
+      "published": "2026-12-24T09:15:20Z",
+      "updated": "2026-12-24T09:15:20Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40628v1",
+      "title": "Scalable Benchmarking of Large Language Model Errors of Omission in Longitudinal Electronic Health Records",
+      "published": "2026-12-24T09:04:12Z",
+      "updated": "2026-12-24T09:04:12Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40565v1",
+      "title": "MAC-Nav: Multi-Agent Collaborative Navigation via Text-Based Reasoning Trace Sharing",
+      "published": "2026-12-24T08:22:09Z",
+      "updated": "2026-12-24T08:22:09Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40264v1",
+      "title": "From Netlist to Schematic: A CDK with AI Reasoning and AI-Native Tools",
+      "published": "2026-12-24T03:53:22Z",
+      "updated": "2026-12-24T03:53:22Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40235v1",
+      "title": "AAC-BENCH: Benchmarking Audio as Context for Proactive Voice Agents",
+      "published": "2026-12-24T03:17:27Z",
+      "updated": "2026-12-24T03:17:27Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40227v1",
+      "title": "Beyond Consensus: Anchoring Self-Evolving Reasoning in Code Execution",
+      "published": "2026-12-24T03:07:29Z",
+      "updated": "2026-12-24T03:07:29Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40075v1",
+      "title": "QuickGameBench: Benchmarking AI Systems That See, Think, and Act in Realtime",
+      "published": "2026-12-23T23:22:32Z",
+      "updated": "2026-12-23T23:22:32Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.40053v1",
+      "title": "Iris Safety Evaluations: Benchmarking Refusal Behavior Across Content Harms",
+      "published": "2026-12-23T22:47:52Z",
+      "updated": "2026-12-23T22:47:52Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.39907v1",
+      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
+      "published": "2026-12-23T19:56:56Z",
+      "updated": "2026-12-23T19:56:56Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.39754v1",
       "title": "Helpful to the User, Harmless to Others? A Live-Service Benchmark for Helpful and Harmless Web Agents When the Two Conflict",
@@ -2024,6 +2090,10 @@
     },
     {
       "at": "2026-12-24T23:13:53.212955+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-25T03:02:02.932164+00:00",
       "status": "ok"
     }
   ],
