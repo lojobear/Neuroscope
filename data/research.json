@@ -1,8 +1,128 @@
 {
-  "last_attempt": "2026-12-29T04:55:15.085509+00:00",
+  "last_attempt": "2026-12-29T08:15:16.035514+00:00",
   "status": "ok",
-  "last_success": "2026-12-29T04:55:15.085509+00:00",
+  "last_success": "2026-12-29T08:15:16.035514+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.45134v1",
+      "title": "Consciousness in the Light of a Theory of Brain Function",
+      "published": "2026-12-28T16:48:39Z",
+      "updated": "2026-12-28T16:48:39Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45092v1",
+      "title": "FlashCodeReview: Efficient Agentic Code Review with Breadth-First Reasoning",
+      "published": "2026-12-28T16:17:43Z",
+      "updated": "2026-12-28T16:17:43Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45089v1",
+      "title": "SIQ2-Long: Evaluating Evidence Retrieval for Long-Horizon Social Reasoning",
+      "published": "2026-12-28T16:15:24Z",
+      "updated": "2026-12-28T16:15:24Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.45020v1",
+      "title": "HAREES: Harness Optimization for On-Device Reasoning Models",
+      "published": "2026-12-28T15:35:58Z",
+      "updated": "2026-12-28T15:35:58Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.44940v1",
+      "title": "Can Image Models Animate on Cue? A Benchmark and Agentic Workflow for GIF Generation",
+      "published": "2026-12-28T14:42:13Z",
+      "updated": "2026-12-28T14:42:13Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.44839v1",
+      "title": "Showing the Reasoning Hinders Correction: What a Language Model Should See When It Retries",
+      "published": "2026-12-28T13:32:24Z",
+      "updated": "2026-12-28T13:32:24Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.44768v1",
+      "title": "CropYield-Bench: A Benchmark for Multivariate Time Series-Based Crop Yield Forecasting",
+      "published": "2026-12-28T12:35:54Z",
+      "updated": "2026-12-28T12:35:54Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.44715v1",
+      "title": "PEN-EVAL: A Pen-Trajectory Reasoning Benchmark for Multimodal Agents",
+      "published": "2026-12-28T11:52:10Z",
+      "updated": "2026-12-28T11:52:10Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.44534v1",
+      "title": "Validator Acceptance Alone Does Not Establish Behavioral Fidelity: Auditing Synthetic Benchmarks for LLM Agents",
+      "published": "2026-12-28T09:18:17Z",
+      "updated": "2026-12-28T09:18:17Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.44397v1",
+      "title": "ReDAPT: Recurrent Depth Adaptation for Large Reasoning Models",
+      "published": "2026-12-28T07:23:25Z",
+      "updated": "2026-12-28T07:23:25Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.44333v1",
+      "title": "QuantitativeFinance-Bench: Benchmarking AI Agents on Real-World Quantitative Finance Tasks",
+      "published": "2026-12-28T06:38:34Z",
+      "updated": "2026-12-28T06:38:34Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.44332v1",
+      "title": "C2A-Kernel-Bench: Benchmarking Continuous Kernel Evolution for CUDA-to-Ascend Migration",
+      "published": "2026-12-28T06:37:42Z",
+      "updated": "2026-12-28T06:37:42Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.44205v1",
+      "title": "An Executable Benchmark for Faithful Evidence Revision in LLM-Based Scientific Synthesis",
+      "published": "2026-12-28T04:05:56Z",
+      "updated": "2026-12-28T04:05:56Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.44150v1",
+      "title": "Can Personalized Agents Really Forget? A Multi-Scenario Benchmark for Selective Forgetting",
+      "published": "2026-12-28T02:56:46Z",
+      "updated": "2026-12-28T02:56:46Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.44003v1",
+      "title": "AgentEDA-Bench: Evaluating the Professional Knowledge and Reasoning of AI Agents in Chip Design",
+      "published": "2026-12-27T22:46:44Z",
+      "updated": "2026-12-27T22:46:44Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.43870v1",
+      "title": "MedMAP: A Medically Grounded Multi-Modal Benchmark for Modality-Asymmetric Privacy",
+      "published": "2026-12-27T18:45:10Z",
+      "updated": "2026-12-27T18:45:10Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.43851v1",
+      "title": "RubricVerifier-STEM: Auditable Criterion-Level Rewards for STEM Reasoning",
+      "published": "2026-12-27T18:09:51Z",
+      "updated": "2026-12-27T18:09:51Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.43678v1",
+      "title": "IAU-Bench: A New Benchmark Towards Fine-Grained Industrial Anomaly Understanding with Multimodal Large Language Models",
+      "published": "2026-12-27T15:15:52Z",
+      "updated": "2026-12-27T15:15:52Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.43410v1",
+      "title": "Human-Scene Graph: Agentic Body-Aware Spatial Reasoning",
+      "published": "2026-12-27T09:55:05Z",
+      "updated": "2026-12-27T09:55:05Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.43175v1",
+      "title": "FakeWorldEval400: A Contract-Grounded Benchmark for Evaluating Multi-User Coordination in Language Agents",
+      "published": "2026-12-27T03:36:06Z",
+      "updated": "2026-12-27T03:36:06Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.42926v1",
       "title": "Understanding and Improving LLM Reasoning Reliability in Multimodal Geometry Proofs",
@@ -2366,6 +2486,10 @@
     },
     {
       "at": "2026-12-29T04:55:15.085509+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-29T08:15:16.035514+00:00",
       "status": "ok"
     }
   ],
