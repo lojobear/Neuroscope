@@ -1,8 +1,50 @@
 {
-  "last_attempt": "2026-12-30T03:28:37.741478+00:00",
+  "last_attempt": "2026-12-30T09:50:38.084181+00:00",
   "status": "ok",
-  "last_success": "2026-12-30T03:28:37.741478+00:00",
+  "last_success": "2026-12-30T09:50:38.084181+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.47164v1",
+      "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
+      "published": "2026-12-29T18:51:40Z",
+      "updated": "2026-12-29T18:51:40Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.47046v1",
+      "title": "DyBenchEval: A Comprehensive Evaluation Suite for Measuring LLM-as-Dynamic-Benchmarker",
+      "published": "2026-12-29T17:53:27Z",
+      "updated": "2026-12-29T17:53:27Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.46915v1",
+      "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+      "published": "2026-12-29T16:44:55Z",
+      "updated": "2026-12-29T16:44:55Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.46826v1",
+      "title": "TopoBound: From Pixel Proximity to Path Topology for Vision-Language Reasoning on Dense Maps",
+      "published": "2026-12-29T15:43:47Z",
+      "updated": "2026-12-29T15:43:47Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.46789v1",
+      "title": "AoG: Uncertainty-Guided Adaptive Reasoning over Knowledge Graphs",
+      "published": "2026-12-29T15:24:14Z",
+      "updated": "2026-12-29T15:24:14Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.46738v1",
+      "title": "MAS-World: Benchmarking Long-Horizon Multi-Agent Systems in a Shared Game World",
+      "published": "2026-12-29T14:55:36Z",
+      "updated": "2026-12-29T14:55:36Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.46468v1",
+      "title": "Agentic IoT Benchmarking Through End-to-End Evaluation of Small-Large Model Collaboration",
+      "published": "2026-12-29T12:05:00Z",
+      "updated": "2026-12-29T12:05:00Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.46268v1",
       "title": "Token-Efficient Reasoning in Large Language Models: Understanding, Methods, and Evaluation",
@@ -2604,6 +2646,10 @@
     },
     {
       "at": "2026-12-30T03:28:37.741478+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-30T09:50:38.084181+00:00",
       "status": "ok"
     }
   ],
