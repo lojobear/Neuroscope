@@ -1,8 +1,92 @@
 {
-  "last_attempt": "2026-12-31T00:59:52.771606+00:00",
+  "last_attempt": "2026-12-31T07:16:30.516909+00:00",
   "status": "ok",
-  "last_success": "2026-12-31T00:59:52.771606+00:00",
+  "last_success": "2026-12-31T07:16:30.516909+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.48971v1",
+      "title": "Large Language Models as Short-Answer Markers: Reference Answers, Rater Bias and the Human Agreement Ceiling on Public Benchmarks",
+      "published": "2026-12-30T17:51:07Z",
+      "updated": "2026-12-30T17:51:07Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.48917v1",
+      "title": "SinhalaSafe: A Human-Verified Benchmark of Language Model Safety in Formal and Romanized Sinhala",
+      "published": "2026-12-30T17:26:34Z",
+      "updated": "2026-12-30T17:26:34Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.48365v1",
+      "title": "InterChartQA: Benchmarking Multimodal Large Language Models for Interaction-Driven Chart Analysis",
+      "published": "2026-12-30T12:35:18Z",
+      "updated": "2026-12-30T12:35:18Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.48363v1",
+      "title": "MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark",
+      "published": "2026-12-30T12:33:22Z",
+      "updated": "2026-12-30T12:33:22Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.48147v1",
+      "title": "Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios",
+      "published": "2026-12-30T10:06:06Z",
+      "updated": "2026-12-30T10:06:06Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.48125v1",
+      "title": "Harnessing mmWave Language Models to Reason over Long-Horizon Human Behavior",
+      "published": "2026-12-30T09:53:47Z",
+      "updated": "2026-12-30T09:53:47Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.48121v1",
+      "title": "Reasoning-Privileged Answer-First Tuning: Zero-Decode Language Models for Efficient Decision Tasks",
+      "published": "2026-12-30T09:52:46Z",
+      "updated": "2026-12-30T09:52:46Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.48086v1",
+      "title": "OrganicBench: Can Large Language Models Reason Like Chemists?",
+      "published": "2026-12-30T09:27:49Z",
+      "updated": "2026-12-30T09:27:49Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.48065v1",
+      "title": "Temporal Logics on Finite Traces: Automata-Theoretic Reasoning and Synthesis",
+      "published": "2026-12-30T09:17:08Z",
+      "updated": "2026-12-30T09:17:08Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.47970v1",
+      "title": "RoboMurphy: Benchmarking Closed-Loop Recovery of Robot-Use Agents under Chained Physical Traps",
+      "published": "2026-12-30T08:05:20Z",
+      "updated": "2026-12-30T08:05:20Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.47859v1",
+      "title": "Red-Teaming Reasoning Monitors by Compressing Hidden Scratchpads",
+      "published": "2026-12-30T06:27:13Z",
+      "updated": "2026-12-30T06:27:13Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.47603v1",
+      "title": "Goodhart's Law in Performance Benchmarks: Measuring and Mitigating Software Overoptimization",
+      "published": "2026-12-30T02:33:26Z",
+      "updated": "2026-12-30T02:33:26Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.47400v1",
+      "title": "Learning What to Trust: From Heterogeneous Operational Feedback to Calibrated Reasoning-Enabled Security Triage",
+      "published": "2026-12-29T21:55:41Z",
+      "updated": "2026-12-29T21:55:41Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.47348v1",
+      "title": "CausalMix: Benchmarking Hybrid Causal Discovery with Language Models",
+      "published": "2026-12-29T20:48:12Z",
+      "updated": "2026-12-29T20:48:12Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.47164v1",
       "title": "WoRV-0: Native Robot Control with Memory and Reasoning from Simulated Demonstrations",
@@ -2666,6 +2750,10 @@
     },
     {
       "at": "2026-12-31T00:59:52.771606+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2026-12-31T07:16:30.516909+00:00",
       "status": "ok"
     }
   ],
