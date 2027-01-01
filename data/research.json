@@ -1,8 +1,44 @@
 {
-  "last_attempt": "2027-01-01T02:06:15.616878+00:00",
+  "last_attempt": "2027-01-01T03:45:12.001243+00:00",
   "status": "ok",
-  "last_success": "2027-01-01T02:06:15.616878+00:00",
+  "last_success": "2027-01-01T03:45:12.001243+00:00",
   "papers": [
+    {
+      "id": "https://arxiv.org/abs/2612.50110v1",
+      "title": "FD-ToolBench: Benchmarking Full-Duplex Voice Agents Across Live Tool Calling and Asynchronous Result Delivery",
+      "published": "2026-12-31T09:19:10Z",
+      "updated": "2026-12-31T09:19:10Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.50090v1",
+      "title": "Prefill-Only Inference-Cost Attacks and Defenses in Reasoning RAG via Conflict-Induced Hesitation",
+      "published": "2026-12-31T09:02:33Z",
+      "updated": "2026-12-31T09:02:33Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.50070v1",
+      "title": "Act Fast, Stop Right: Benchmarking Adaptive Action Batching in GUI Agents",
+      "published": "2026-12-31T08:45:53Z",
+      "updated": "2026-12-31T08:45:53Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.49956v1",
+      "title": "InterReason: Sharing and Shaping Situated Reasoning with AR Agents",
+      "published": "2026-12-31T07:15:57Z",
+      "updated": "2026-12-31T07:15:57Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.49909v1",
+      "title": "FUABench: Benchmarking LLM Agents for Direct Tokamak Plasma Control",
+      "published": "2026-12-31T06:41:45Z",
+      "updated": "2026-12-31T06:41:45Z"
+    },
+    {
+      "id": "https://arxiv.org/abs/2612.49873v1",
+      "title": "RegBench: Source-Grounded Benchmarks for Regulatory Cross-Reference Reasoning",
+      "published": "2026-12-31T06:15:09Z",
+      "updated": "2026-12-31T06:15:09Z"
+    },
     {
       "id": "https://arxiv.org/abs/2612.49532v1",
       "title": "Newtonometry: Benchmarking AI Agents on Applied Science",
@@ -2814,6 +2850,10 @@
     },
     {
       "at": "2027-01-01T02:06:15.616878+00:00",
+      "status": "ok"
+    },
+    {
+      "at": "2027-01-01T03:45:12.001243+00:00",
       "status": "ok"
     }
   ],
